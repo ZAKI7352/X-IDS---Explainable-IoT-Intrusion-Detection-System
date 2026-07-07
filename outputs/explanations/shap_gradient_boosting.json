@@ -1,0 +1,189 @@
+{
+  "model": "gradient_boosting",
+  "global_importance": {
+    "dst_ip_entropy": 0.16403508771929826,
+    "src_ip_entropy": 0.0,
+    "fwd_pkt_count": 0.0,
+    "window_size": 0.0,
+    "fwd_bwd_ratio": 0.0,
+    "payload_entropy": 0.0,
+    "pkt_rate": 0.0,
+    "syn_flag_ratio": 0.0,
+    "src_port": 0.0,
+    "pkt_size_mean": 0.0,
+    "flow_duration": 0.0,
+    "dst_port": 0.0,
+    "byte_per_pkt": 0.0,
+    "inter_arrival": 0.0,
+    "bwd_pkt_count": 0.0
+  },
+  "builtin_importance": {
+    "src_ip_entropy": 0.7005605186398917,
+    "dst_ip_entropy": 0.29943948135987236,
+    "inter_arrival": 4.710941822074758e-14,
+    "pkt_size_mean": 3.7111464515989444e-14,
+    "byte_per_pkt": 3.5052804114029774e-14,
+    "flow_duration": 3.404511914020823e-14,
+    "syn_flag_ratio": 2.737838388513682e-14,
+    "payload_entropy": 2.5660865620147353e-14,
+    "fwd_bwd_ratio": 1.2505820296581564e-14,
+    "pkt_rate": 8.315597318222962e-15,
+    "fwd_pkt_count": 5.783296391114348e-15,
+    "bwd_pkt_count": 1.673447381685923e-15,
+    "src_port": 1.4348725493091846e-15,
+    "window_size": 0.0,
+    "dst_port": 0.0
+  },
+  "top_k_global": [
+    "dst_ip_entropy",
+    "src_ip_entropy",
+    "fwd_pkt_count",
+    "window_size",
+    "fwd_bwd_ratio",
+    "payload_entropy",
+    "pkt_rate",
+    "syn_flag_ratio",
+    "src_port",
+    "pkt_size_mean"
+  ],
+  "local_instances": {
+    "high_confidence_attack": {
+      "instance_idx": 4243,
+      "instance_type": "high_confidence_attack",
+      "true_label": 1,
+      "pred_prob": 0.9999715261292131,
+      "base_value": 0.1333365135207815,
+      "shap_values": {
+        "src_ip_entropy": -2.1486520671031513,
+        "dst_ip_entropy": -0.14052948130470624,
+        "fwd_pkt_count": 2.4235867409696526e-12,
+        "window_size": -0.0,
+        "fwd_bwd_ratio": 5.987887561909646e-12,
+        "payload_entropy": 8.883526426316049e-14,
+        "pkt_rate": -4.680146835986104e-12,
+        "syn_flag_ratio": 5.921445153745574e-16,
+        "src_port": 4.31931074283248e-11,
+        "pkt_size_mean": -4.864774083456137e-12,
+        "flow_duration": 1.0663704992059885e-13,
+        "dst_port": 0.0,
+        "byte_per_pkt": -2.9145429945206853e-12,
+        "inter_arrival": 1.5666720611332275e-14,
+        "bwd_pkt_count": -3.9158668731450594e-14
+      },
+      "top_5_features": [
+        [
+          "src_ip_entropy",
+          -2.1486520671031513
+        ],
+        [
+          "dst_ip_entropy",
+          -0.14052948130470624
+        ],
+        [
+          "src_port",
+          4.31931074283248e-11
+        ],
+        [
+          "fwd_bwd_ratio",
+          5.987887561909646e-12
+        ],
+        [
+          "pkt_size_mean",
+          -4.864774083456137e-12
+        ]
+      ]
+    },
+    "high_confidence_benign": {
+      "instance_idx": 2631,
+      "instance_type": "high_confidence_benign",
+      "true_label": 0,
+      "pred_prob": 9.028951591949345e-06,
+      "base_value": 0.1333365135207815,
+      "shap_values": {
+        "src_ip_entropy": 0.7189189518568321,
+        "dst_ip_entropy": -0.07691733460332865,
+        "fwd_pkt_count": -1.788966350318038e-13,
+        "window_size": 0.0,
+        "fwd_bwd_ratio": -3.95270141584005e-14,
+        "payload_entropy": -1.0395515740507881e-14,
+        "pkt_rate": -4.79152902079635e-12,
+        "syn_flag_ratio": -5.089526362106614e-15,
+        "src_port": -9.446626915631946e-12,
+        "pkt_size_mean": -8.885568472317799e-12,
+        "flow_duration": -8.271784995481611e-14,
+        "dst_port": 0.0,
+        "byte_per_pkt": 1.4925727522254484e-12,
+        "inter_arrival": -2.4483818514958446e-15,
+        "bwd_pkt_count": 1.2718200100813018e-14
+      },
+      "top_5_features": [
+        [
+          "src_ip_entropy",
+          0.7189189518568321
+        ],
+        [
+          "dst_ip_entropy",
+          -0.07691733460332865
+        ],
+        [
+          "src_port",
+          -9.446626915631946e-12
+        ],
+        [
+          "pkt_size_mean",
+          -8.885568472317799e-12
+        ],
+        [
+          "pkt_rate",
+          -4.79152902079635e-12
+        ]
+      ]
+    },
+    "borderline": {
+      "instance_idx": 0,
+      "instance_type": "borderline",
+      "true_label": 1,
+      "pred_prob": 0.9999651632205134,
+      "base_value": 0.1333365135207815,
+      "shap_values": {
+        "src_ip_entropy": -2.166133898967049,
+        "dst_ip_entropy": -0.15920923706969908,
+        "fwd_pkt_count": 2.464069815707453e-12,
+        "window_size": -0.0,
+        "fwd_bwd_ratio": 1.173146747725743e-12,
+        "payload_entropy": 1.9190040398065953e-14,
+        "pkt_rate": -2.4309067448980642e-12,
+        "syn_flag_ratio": 4.601086225874468e-15,
+        "src_port": 1.709564550148935e-11,
+        "pkt_size_mean": 6.965536785595037e-12,
+        "flow_duration": 3.4196843747895144e-13,
+        "dst_port": -0.0,
+        "byte_per_pkt": -2.794333442413931e-12,
+        "inter_arrival": 1.5075205975325546e-16,
+        "bwd_pkt_count": -3.2464879204706906e-14
+      },
+      "top_5_features": [
+        [
+          "src_ip_entropy",
+          -2.166133898967049
+        ],
+        [
+          "dst_ip_entropy",
+          -0.15920923706969908
+        ],
+        [
+          "src_port",
+          1.709564550148935e-11
+        ],
+        [
+          "pkt_size_mean",
+          6.965536785595037e-12
+        ],
+        [
+          "byte_per_pkt",
+          -2.794333442413931e-12
+        ]
+      ]
+    }
+  }
+}

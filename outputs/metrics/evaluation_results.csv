@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1_score,roc_auc,fpr,fnr,tp,tn,fp,fn
+decision_tree,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1500,6000,0,0
+logistic_regression,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1500,6000,0,0
+random_forest,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1500,6000,0,0
+gradient_boosting,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1500,6000,0,0

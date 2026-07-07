@@ -1,0 +1,572 @@
+{
+  "random_forest": {
+    "model": "random_forest",
+    "instances": {
+      "high_confidence_attack": {
+        "lime_weights": {
+          "src_ip_entropy": -0.007909139496735822,
+          "dst_ip_entropy": -0.07744829051309414,
+          "fwd_pkt_count": 7.289441717076515e-06,
+          "window_size": -1.1536254250053777e-06,
+          "fwd_bwd_ratio": 0.00038818891058560267,
+          "payload_entropy": 0.0032737469261794176,
+          "pkt_rate": -3.4194372974320676e-06,
+          "syn_flag_ratio": -0.0020608291495916027,
+          "src_port": -7.403027188847811e-07,
+          "pkt_size_mean": -8.642522531730815e-05,
+          "flow_duration": 0.0032695080481200305,
+          "dst_port": -1.8136380487560386e-06,
+          "byte_per_pkt": -0.00032592356641553686,
+          "inter_arrival": -0.00187333778379645,
+          "bwd_pkt_count": 0.0008303134548445779
+        },
+        "base_prediction": 1.2265156484995248,
+        "pred_probability": 1.0,
+        "surrogate_r2": 0.16010860227287438,
+        "top_features": [
+          {
+            "feature": "dst_ip_entropy",
+            "weight": -0.07744829051309414,
+            "rank": 1
+          },
+          {
+            "feature": "src_ip_entropy",
+            "weight": -0.007909139496735822,
+            "rank": 2
+          },
+          {
+            "feature": "payload_entropy",
+            "weight": 0.0032737469261794176,
+            "rank": 3
+          },
+          {
+            "feature": "flow_duration",
+            "weight": 0.0032695080481200305,
+            "rank": 4
+          },
+          {
+            "feature": "syn_flag_ratio",
+            "weight": -0.0020608291495916027,
+            "rank": 5
+          },
+          {
+            "feature": "inter_arrival",
+            "weight": -0.00187333778379645,
+            "rank": 6
+          },
+          {
+            "feature": "bwd_pkt_count",
+            "weight": 0.0008303134548445779,
+            "rank": 7
+          },
+          {
+            "feature": "fwd_bwd_ratio",
+            "weight": 0.00038818891058560267,
+            "rank": 8
+          },
+          {
+            "feature": "byte_per_pkt",
+            "weight": -0.00032592356641553686,
+            "rank": 9
+          },
+          {
+            "feature": "pkt_size_mean",
+            "weight": -8.642522531730815e-05,
+            "rank": 10
+          }
+        ],
+        "top_k_feature_names": [
+          "dst_ip_entropy",
+          "src_ip_entropy",
+          "payload_entropy",
+          "flow_duration",
+          "syn_flag_ratio",
+          "inter_arrival",
+          "bwd_pkt_count",
+          "fwd_bwd_ratio",
+          "byte_per_pkt",
+          "pkt_size_mean"
+        ],
+        "instance_idx": 7497,
+        "instance_type": "high_confidence_attack",
+        "true_label": 1
+      },
+      "high_confidence_benign": {
+        "lime_weights": {
+          "src_ip_entropy": 0.018411252735062576,
+          "dst_ip_entropy": -0.47474061809959456,
+          "fwd_pkt_count": 0.0004166120425250253,
+          "window_size": -1.0541818524915473e-05,
+          "fwd_bwd_ratio": -0.0019027490136208371,
+          "payload_entropy": 0.013165790479526087,
+          "pkt_rate": -9.354094254810492e-06,
+          "syn_flag_ratio": 0.0031177124391872815,
+          "src_port": 1.6915856651542945e-06,
+          "pkt_size_mean": 0.00018389329753343655,
+          "flow_duration": -0.0068975937730430675,
+          "dst_port": 3.4382260040050596e-06,
+          "byte_per_pkt": -0.0002625452901519768,
+          "inter_arrival": 0.010451961306552718,
+          "bwd_pkt_count": 0.0012548283339437808
+        },
+        "base_prediction": 1.5457178853889735,
+        "pred_probability": 0.0,
+        "surrogate_r2": 0.6077059822690578,
+        "top_features": [
+          {
+            "feature": "dst_ip_entropy",
+            "weight": -0.47474061809959456,
+            "rank": 1
+          },
+          {
+            "feature": "src_ip_entropy",
+            "weight": 0.018411252735062576,
+            "rank": 2
+          },
+          {
+            "feature": "payload_entropy",
+            "weight": 0.013165790479526087,
+            "rank": 3
+          },
+          {
+            "feature": "inter_arrival",
+            "weight": 0.010451961306552718,
+            "rank": 4
+          },
+          {
+            "feature": "flow_duration",
+            "weight": -0.0068975937730430675,
+            "rank": 5
+          },
+          {
+            "feature": "syn_flag_ratio",
+            "weight": 0.0031177124391872815,
+            "rank": 6
+          },
+          {
+            "feature": "fwd_bwd_ratio",
+            "weight": -0.0019027490136208371,
+            "rank": 7
+          },
+          {
+            "feature": "bwd_pkt_count",
+            "weight": 0.0012548283339437808,
+            "rank": 8
+          },
+          {
+            "feature": "fwd_pkt_count",
+            "weight": 0.0004166120425250253,
+            "rank": 9
+          },
+          {
+            "feature": "byte_per_pkt",
+            "weight": -0.0002625452901519768,
+            "rank": 10
+          }
+        ],
+        "top_k_feature_names": [
+          "dst_ip_entropy",
+          "src_ip_entropy",
+          "payload_entropy",
+          "inter_arrival",
+          "flow_duration",
+          "syn_flag_ratio",
+          "fwd_bwd_ratio",
+          "bwd_pkt_count",
+          "fwd_pkt_count",
+          "byte_per_pkt"
+        ],
+        "instance_idx": 1,
+        "instance_type": "high_confidence_benign",
+        "true_label": 0
+      },
+      "borderline": {
+        "lime_weights": {
+          "src_ip_entropy": 0.0012147759633874483,
+          "dst_ip_entropy": -0.0021681630805605897,
+          "fwd_pkt_count": 0.00010691128949208707,
+          "window_size": -4.831623624693752e-07,
+          "fwd_bwd_ratio": 0.00013937278294397568,
+          "payload_entropy": -0.0018425572703554872,
+          "pkt_rate": -1.0682185304016547e-05,
+          "syn_flag_ratio": -8.959374220489594e-05,
+          "src_port": 9.238980383550377e-07,
+          "pkt_size_mean": 5.618853697254149e-05,
+          "flow_duration": 4.7422397173438094e-05,
+          "dst_port": -6.760600034824919e-07,
+          "byte_per_pkt": 4.9854200800632585e-05,
+          "inter_arrival": 0.0015125966864198525,
+          "bwd_pkt_count": -0.0011338657320944343
+        },
+        "base_prediction": 0.909924181715512,
+        "pred_probability": 0.967124542124542,
+        "surrogate_r2": 0.20292625115247187,
+        "top_features": [
+          {
+            "feature": "dst_ip_entropy",
+            "weight": -0.0021681630805605897,
+            "rank": 1
+          },
+          {
+            "feature": "payload_entropy",
+            "weight": -0.0018425572703554872,
+            "rank": 2
+          },
+          {
+            "feature": "inter_arrival",
+            "weight": 0.0015125966864198525,
+            "rank": 3
+          },
+          {
+            "feature": "src_ip_entropy",
+            "weight": 0.0012147759633874483,
+            "rank": 4
+          },
+          {
+            "feature": "bwd_pkt_count",
+            "weight": -0.0011338657320944343,
+            "rank": 5
+          },
+          {
+            "feature": "fwd_bwd_ratio",
+            "weight": 0.00013937278294397568,
+            "rank": 6
+          },
+          {
+            "feature": "fwd_pkt_count",
+            "weight": 0.00010691128949208707,
+            "rank": 7
+          },
+          {
+            "feature": "syn_flag_ratio",
+            "weight": -8.959374220489594e-05,
+            "rank": 8
+          },
+          {
+            "feature": "pkt_size_mean",
+            "weight": 5.618853697254149e-05,
+            "rank": 9
+          },
+          {
+            "feature": "byte_per_pkt",
+            "weight": 4.9854200800632585e-05,
+            "rank": 10
+          }
+        ],
+        "top_k_feature_names": [
+          "dst_ip_entropy",
+          "payload_entropy",
+          "inter_arrival",
+          "src_ip_entropy",
+          "bwd_pkt_count",
+          "fwd_bwd_ratio",
+          "fwd_pkt_count",
+          "syn_flag_ratio",
+          "pkt_size_mean",
+          "byte_per_pkt"
+        ],
+        "instance_idx": 2959,
+        "instance_type": "borderline",
+        "true_label": 1
+      }
+    },
+    "top_k_lime_features": [
+      "dst_ip_entropy",
+      "src_ip_entropy",
+      "payload_entropy",
+      "inter_arrival",
+      "flow_duration",
+      "syn_flag_ratio",
+      "bwd_pkt_count",
+      "fwd_bwd_ratio",
+      "byte_per_pkt",
+      "fwd_pkt_count"
+    ],
+    "avg_surrogate_r2": 0.32358027856480137
+  },
+  "gradient_boosting": {
+    "model": "gradient_boosting",
+    "instances": {
+      "high_confidence_attack": {
+        "lime_weights": {
+          "src_ip_entropy": -0.0018622838292542288,
+          "dst_ip_entropy": -0.9703727760799232,
+          "fwd_pkt_count": -0.0011900879062520194,
+          "window_size": 3.8060951499068457e-06,
+          "fwd_bwd_ratio": -0.005094083205878185,
+          "payload_entropy": 0.0737882980797591,
+          "pkt_rate": 9.409934853849687e-05,
+          "syn_flag_ratio": -0.053210559006467074,
+          "src_port": -7.669208256215306e-06,
+          "pkt_size_mean": -0.0004985027338023366,
+          "flow_duration": -0.0002431062095861916,
+          "dst_port": 9.104886043823806e-06,
+          "byte_per_pkt": -1.4275777558561064e-05,
+          "inter_arrival": -0.018625324543858082,
+          "bwd_pkt_count": 0.007034809861953616
+        },
+        "base_prediction": 6.520824096661661,
+        "pred_probability": 0.9999715261292131,
+        "surrogate_r2": 0.5982247032434167,
+        "top_features": [
+          {
+            "feature": "dst_ip_entropy",
+            "weight": -0.9703727760799232,
+            "rank": 1
+          },
+          {
+            "feature": "payload_entropy",
+            "weight": 0.0737882980797591,
+            "rank": 2
+          },
+          {
+            "feature": "syn_flag_ratio",
+            "weight": -0.053210559006467074,
+            "rank": 3
+          },
+          {
+            "feature": "inter_arrival",
+            "weight": -0.018625324543858082,
+            "rank": 4
+          },
+          {
+            "feature": "bwd_pkt_count",
+            "weight": 0.007034809861953616,
+            "rank": 5
+          },
+          {
+            "feature": "fwd_bwd_ratio",
+            "weight": -0.005094083205878185,
+            "rank": 6
+          },
+          {
+            "feature": "src_ip_entropy",
+            "weight": -0.0018622838292542288,
+            "rank": 7
+          },
+          {
+            "feature": "fwd_pkt_count",
+            "weight": -0.0011900879062520194,
+            "rank": 8
+          },
+          {
+            "feature": "pkt_size_mean",
+            "weight": -0.0004985027338023366,
+            "rank": 9
+          },
+          {
+            "feature": "flow_duration",
+            "weight": -0.0002431062095861916,
+            "rank": 10
+          }
+        ],
+        "top_k_feature_names": [
+          "dst_ip_entropy",
+          "payload_entropy",
+          "syn_flag_ratio",
+          "inter_arrival",
+          "bwd_pkt_count",
+          "fwd_bwd_ratio",
+          "src_ip_entropy",
+          "fwd_pkt_count",
+          "pkt_size_mean",
+          "flow_duration"
+        ],
+        "instance_idx": 4243,
+        "instance_type": "high_confidence_attack",
+        "true_label": 1
+      },
+      "high_confidence_benign": {
+        "lime_weights": {
+          "src_ip_entropy": -0.007616554143291277,
+          "dst_ip_entropy": -0.24842871864821864,
+          "fwd_pkt_count": 0.00013784107492071794,
+          "window_size": 1.6353704717038386e-06,
+          "fwd_bwd_ratio": 0.0009610359083124574,
+          "payload_entropy": 0.03808957189227277,
+          "pkt_rate": 3.834452349932529e-06,
+          "syn_flag_ratio": -0.04652826688030149,
+          "src_port": -3.093847435316889e-06,
+          "pkt_size_mean": 0.00011363253333562012,
+          "flow_duration": 0.002649329092127508,
+          "dst_port": -3.988120565915849e-06,
+          "byte_per_pkt": 0.0001211900688172893,
+          "inter_arrival": -0.005607038541199553,
+          "bwd_pkt_count": 0.0017486796888259869
+        },
+        "base_prediction": 0.5927910913489337,
+        "pred_probability": 9.028951591949345e-06,
+        "surrogate_r2": 0.3219621441684747,
+        "top_features": [
+          {
+            "feature": "dst_ip_entropy",
+            "weight": -0.24842871864821864,
+            "rank": 1
+          },
+          {
+            "feature": "syn_flag_ratio",
+            "weight": -0.04652826688030149,
+            "rank": 2
+          },
+          {
+            "feature": "payload_entropy",
+            "weight": 0.03808957189227277,
+            "rank": 3
+          },
+          {
+            "feature": "src_ip_entropy",
+            "weight": -0.007616554143291277,
+            "rank": 4
+          },
+          {
+            "feature": "inter_arrival",
+            "weight": -0.005607038541199553,
+            "rank": 5
+          },
+          {
+            "feature": "flow_duration",
+            "weight": 0.002649329092127508,
+            "rank": 6
+          },
+          {
+            "feature": "bwd_pkt_count",
+            "weight": 0.0017486796888259869,
+            "rank": 7
+          },
+          {
+            "feature": "fwd_bwd_ratio",
+            "weight": 0.0009610359083124574,
+            "rank": 8
+          },
+          {
+            "feature": "fwd_pkt_count",
+            "weight": 0.00013784107492071794,
+            "rank": 9
+          },
+          {
+            "feature": "byte_per_pkt",
+            "weight": 0.0001211900688172893,
+            "rank": 10
+          }
+        ],
+        "top_k_feature_names": [
+          "dst_ip_entropy",
+          "syn_flag_ratio",
+          "payload_entropy",
+          "src_ip_entropy",
+          "inter_arrival",
+          "flow_duration",
+          "bwd_pkt_count",
+          "fwd_bwd_ratio",
+          "fwd_pkt_count",
+          "byte_per_pkt"
+        ],
+        "instance_idx": 2631,
+        "instance_type": "high_confidence_benign",
+        "true_label": 0
+      },
+      "borderline": {
+        "lime_weights": {
+          "src_ip_entropy": -0.06780929212907723,
+          "dst_ip_entropy": -0.9447932492896042,
+          "fwd_pkt_count": -0.0001430949072417215,
+          "window_size": 5.786128822973131e-07,
+          "fwd_bwd_ratio": 0.0029105417771633905,
+          "payload_entropy": 0.06560521110929764,
+          "pkt_rate": 6.723657842335952e-05,
+          "syn_flag_ratio": 0.0310440292396917,
+          "src_port": 3.2106803997090184e-06,
+          "pkt_size_mean": 0.0004909373693093876,
+          "flow_duration": 0.026930924761036076,
+          "dst_port": 1.8638851526970325e-05,
+          "byte_per_pkt": 0.0007669286781162997,
+          "inter_arrival": -0.0013703076105385488,
+          "bwd_pkt_count": 0.0029741352925534478
+        },
+        "base_prediction": 2.2276090806408573,
+        "pred_probability": 0.9999651632205134,
+        "surrogate_r2": 0.5483157674713135,
+        "top_features": [
+          {
+            "feature": "dst_ip_entropy",
+            "weight": -0.9447932492896042,
+            "rank": 1
+          },
+          {
+            "feature": "src_ip_entropy",
+            "weight": -0.06780929212907723,
+            "rank": 2
+          },
+          {
+            "feature": "payload_entropy",
+            "weight": 0.06560521110929764,
+            "rank": 3
+          },
+          {
+            "feature": "syn_flag_ratio",
+            "weight": 0.0310440292396917,
+            "rank": 4
+          },
+          {
+            "feature": "flow_duration",
+            "weight": 0.026930924761036076,
+            "rank": 5
+          },
+          {
+            "feature": "bwd_pkt_count",
+            "weight": 0.0029741352925534478,
+            "rank": 6
+          },
+          {
+            "feature": "fwd_bwd_ratio",
+            "weight": 0.0029105417771633905,
+            "rank": 7
+          },
+          {
+            "feature": "inter_arrival",
+            "weight": -0.0013703076105385488,
+            "rank": 8
+          },
+          {
+            "feature": "byte_per_pkt",
+            "weight": 0.0007669286781162997,
+            "rank": 9
+          },
+          {
+            "feature": "pkt_size_mean",
+            "weight": 0.0004909373693093876,
+            "rank": 10
+          }
+        ],
+        "top_k_feature_names": [
+          "dst_ip_entropy",
+          "src_ip_entropy",
+          "payload_entropy",
+          "syn_flag_ratio",
+          "flow_duration",
+          "bwd_pkt_count",
+          "fwd_bwd_ratio",
+          "inter_arrival",
+          "byte_per_pkt",
+          "pkt_size_mean"
+        ],
+        "instance_idx": 0,
+        "instance_type": "borderline",
+        "true_label": 1
+      }
+    },
+    "top_k_lime_features": [
+      "dst_ip_entropy",
+      "payload_entropy",
+      "syn_flag_ratio",
+      "src_ip_entropy",
+      "flow_duration",
+      "inter_arrival",
+      "bwd_pkt_count",
+      "fwd_bwd_ratio",
+      "fwd_pkt_count",
+      "pkt_size_mean"
+    ],
+    "avg_surrogate_r2": 0.4895008716277349
+  }
+}

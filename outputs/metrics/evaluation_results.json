@@ -1,0 +1,58 @@
+[
+  {
+    "model": "decision_tree",
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "tp": 1500,
+    "tn": 6000,
+    "fp": 0,
+    "fn": 0
+  },
+  {
+    "model": "logistic_regression",
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "tp": 1500,
+    "tn": 6000,
+    "fp": 0,
+    "fn": 0
+  },
+  {
+    "model": "random_forest",
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "tp": 1500,
+    "tn": 6000,
+    "fp": 0,
+    "fn": 0
+  },
+  {
+    "model": "gradient_boosting",
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "tp": 1500,
+    "tn": 6000,
+    "fp": 0,
+    "fn": 0
+  }
+]

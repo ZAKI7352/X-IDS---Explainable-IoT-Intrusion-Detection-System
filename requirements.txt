@@ -1,0 +1,30 @@
+# =============================================================================
+# requirements.txt
+# Project: Explainable IoT Intrusion Detection System
+# Author : Mohammad Zaki (B01816555) — MSc Cyber Security, UWS
+# =============================================================================
+# Install with:  pip install -r requirements.txt
+
+scikit-learn>=1.2.0
+numpy>=1.24.0
+pandas>=1.5.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+scipy>=1.10.0
+joblib>=1.2.0
+
+# Optional — faster gradient boosting (drop-in for GradientBoostingClassifier)
+# xgboost>=1.7.0
+# lightgbm>=3.3.0
+
+# Optional — SHAP library (if available in your environment)
+# shap>=0.41.0
+
+# Optional — LIME library (if available in your environment)
+# lime>=0.2.0
+
+# Optional — imbalanced-learn (SMOTE library)
+# imbalanced-learn>=0.10.0
+# Note: SMOTE is implemented from scratch in 03_preprocessing.py
+#       using sklearn.neighbors.NearestNeighbors if imbalanced-learn
+#       is not available.

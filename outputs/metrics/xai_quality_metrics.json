@@ -1,0 +1,179 @@
+{
+  "fidelity": {
+    "random_forest": {
+      "mean_fidelity_weighted": 0.2919,
+      "mean_fidelity_unweighted": 0.285,
+      "std_fidelity_weighted": 0.1598,
+      "per_instance": [
+        0.159,
+        0.5166,
+        0.2002
+      ]
+    },
+    "gradient_boosting": {
+      "mean_fidelity_weighted": 0.492,
+      "mean_fidelity_unweighted": 0.4987,
+      "std_fidelity_weighted": 0.1087,
+      "per_instance": [
+        0.575,
+        0.3384,
+        0.5626
+      ]
+    }
+  },
+  "stability": {
+    "random_forest": {
+      "mean_spearman_rho": 0.9061,
+      "std_spearman_rho": 0.0244,
+      "n_runs": 30,
+      "interpretation": "stable"
+    },
+    "gradient_boosting": {
+      "mean_spearman_rho": 0.9234,
+      "std_spearman_rho": 0.0064,
+      "n_runs": 30,
+      "interpretation": "stable"
+    }
+  },
+  "agreement": {
+    "random_forest": {
+      "k5": {
+        "k": 5,
+        "jaccard": 0.4286,
+        "intersection": [
+          "payload_entropy",
+          "dst_ip_entropy",
+          "src_ip_entropy"
+        ],
+        "overlap_count": 3,
+        "shap_top_k": [
+          "payload_entropy",
+          "src_ip_entropy",
+          "window_size",
+          "fwd_pkt_count",
+          "dst_ip_entropy"
+        ],
+        "lime_top_k": [
+          "payload_entropy",
+          "flow_duration",
+          "inter_arrival",
+          "src_ip_entropy",
+          "dst_ip_entropy"
+        ]
+      },
+      "k10": {
+        "k": 10,
+        "jaccard": 0.5385,
+        "intersection": [
+          "payload_entropy",
+          "fwd_bwd_ratio",
+          "bwd_pkt_count",
+          "src_ip_entropy",
+          "syn_flag_ratio",
+          "fwd_pkt_count",
+          "dst_ip_entropy"
+        ],
+        "overlap_count": 7,
+        "shap_top_k": [
+          "payload_entropy",
+          "fwd_bwd_ratio",
+          "pkt_rate",
+          "bwd_pkt_count",
+          "src_port",
+          "src_ip_entropy",
+          "syn_flag_ratio",
+          "window_size",
+          "fwd_pkt_count",
+          "dst_ip_entropy"
+        ],
+        "lime_top_k": [
+          "payload_entropy",
+          "fwd_bwd_ratio",
+          "bwd_pkt_count",
+          "flow_duration",
+          "inter_arrival",
+          "src_ip_entropy",
+          "syn_flag_ratio",
+          "fwd_pkt_count",
+          "byte_per_pkt",
+          "dst_ip_entropy"
+        ]
+      }
+    },
+    "gradient_boosting": {
+      "k5": {
+        "k": 5,
+        "jaccard": 0.25,
+        "intersection": [
+          "src_ip_entropy",
+          "dst_ip_entropy"
+        ],
+        "overlap_count": 2,
+        "shap_top_k": [
+          "fwd_bwd_ratio",
+          "src_ip_entropy",
+          "window_size",
+          "fwd_pkt_count",
+          "dst_ip_entropy"
+        ],
+        "lime_top_k": [
+          "payload_entropy",
+          "flow_duration",
+          "src_ip_entropy",
+          "syn_flag_ratio",
+          "dst_ip_entropy"
+        ]
+      },
+      "k10": {
+        "k": 10,
+        "jaccard": 0.5385,
+        "intersection": [
+          "payload_entropy",
+          "fwd_bwd_ratio",
+          "src_ip_entropy",
+          "syn_flag_ratio",
+          "fwd_pkt_count",
+          "pkt_size_mean",
+          "dst_ip_entropy"
+        ],
+        "overlap_count": 7,
+        "shap_top_k": [
+          "payload_entropy",
+          "fwd_bwd_ratio",
+          "pkt_rate",
+          "src_port",
+          "src_ip_entropy",
+          "syn_flag_ratio",
+          "window_size",
+          "fwd_pkt_count",
+          "pkt_size_mean",
+          "dst_ip_entropy"
+        ],
+        "lime_top_k": [
+          "payload_entropy",
+          "fwd_bwd_ratio",
+          "bwd_pkt_count",
+          "flow_duration",
+          "inter_arrival",
+          "src_ip_entropy",
+          "syn_flag_ratio",
+          "fwd_pkt_count",
+          "pkt_size_mean",
+          "dst_ip_entropy"
+        ]
+      }
+    }
+  },
+  "summary": {
+    "random_forest": {
+      "fidelity": 0.2919,
+      "stability": 0.9061,
+      "jaccard_k10": 0.5385
+    },
+    "gradient_boosting": {
+      "fidelity": 0.492,
+      "stability": 0.9234,
+      "jaccard_k10": 0.5385
+    }
+  }
+}

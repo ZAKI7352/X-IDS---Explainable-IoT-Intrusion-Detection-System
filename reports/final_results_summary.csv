@@ -1,0 +1,5 @@
+model,f1_score,roc_auc,fpr,fnr,train_time,inference_ms,fidelity,stability,jaccard_k10
+decision_tree,1.0,1.0,0.0,0.0,0.099,0.139,0.0,0.0,0.0
+logistic_regression,1.0,1.0,0.0,0.0,0.081,0.449,0.0,0.0,0.0
+random_forest,1.0,1.0,0.0,0.0,2.116,50.992,0.2919,0.9061,0.5385
+gradient_boosting,1.0,1.0,0.0,0.0,20.508,2.649,0.492,0.9234,0.5385

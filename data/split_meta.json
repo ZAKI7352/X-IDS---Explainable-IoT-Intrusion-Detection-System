@@ -1,0 +1,9 @@
+{
+  "n_train": 60000,
+  "n_val": 5000,
+  "n_test": 7500,
+  "train_attack": 30000,
+  "val_attack": 1000,
+  "test_attack": 1500,
+  "random_seed": 42
+}
