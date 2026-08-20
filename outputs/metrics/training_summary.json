@@ -1,9 +1,9 @@
 {
   "training_times": {
-    "decision_tree": 0.099,
-    "logistic_regression": 0.081,
-    "random_forest": 2.116,
-    "gradient_boosting": 20.508
+    "decision_tree": 0.078,
+    "logistic_regression": 0.072,
+    "random_forest": 1.792,
+    "gradient_boosting": 15.734
   },
   "val_accuracy": {
     "decision_tree": 1.0,

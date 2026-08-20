@@ -40,13 +40,8 @@ from config import (
 plt.style.use(PLOT_STYLE)
 
 
-# ── SMOTE implementation (no external dependency) ─────────────────────────────
+# ── SMOTE implementation (no external dependency)
 class SimpleSMOTE:
-    """
-    Synthetic Minority Oversampling Technique.
-    Implemented from scratch using sklearn NearestNeighbors.
-    Reference: Chawla et al. (2002)
-    """
     def __init__(self, k_neighbors: int = 5, random_state: int = 42):
         self.k = k_neighbors
         self.rng = np.random.default_rng(random_state)

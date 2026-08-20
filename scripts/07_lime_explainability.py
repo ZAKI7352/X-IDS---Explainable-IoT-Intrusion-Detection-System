@@ -42,13 +42,8 @@ os.makedirs(EXPL_DIR, exist_ok=True)
 np.random.seed(RANDOM_SEED)
 
 
-# ── LIME implementation ────────────────────────────────────────────────────────
+# ── LIME implementation 
 class LIMEExplainer:
-    """
-    Local Interpretable Model-agnostic Explanations (LIME) for tabular data.
-    Implements the core algorithm from Ribeiro, Singh & Guestrin (2016).
-    """
-
     def __init__(
         self,
         n_samples:    int   = 200,
@@ -72,27 +67,14 @@ class LIMEExplainer:
         X_background:  np.ndarray,
         feature_names: list,
     ) -> dict:
-        """
-        Generate a LIME explanation for a single instance.
-
-        Parameters
-        ----------
-        instance      : (n_features,) array — the instance to explain
-        predict_fn    : callable returning probabilities (shape [n, 2])
-        X_background  : (n_bg, n_features) — background data for sampling dist
-        feature_names : list of feature names
-
-        Returns
-        -------
-        dict with keys: weights, base_prediction, top_features
-        """
+        
         n_feat = len(feature_names)
 
-        # ── Step 1: Estimate feature distribution from background data ────────
+        # ── Step 1: Estimate feature distribution from background data 
         means = X_background.mean(axis=0)
         stds  = X_background.std(axis=0) + 1e-8
 
-        # ── Step 2: Sample perturbed neighbourhood ────────────────────────────
+        # ── Step 2: Sample perturbed neighbourhood 
         # Sample from N(instance, std) — Gaussian neighbourhood
         Z = self.rng.normal(
             loc   = instance,
@@ -102,16 +84,16 @@ class LIMEExplainer:
         # Include original instance
         Z = np.vstack([instance.reshape(1, -1), Z])
 
-        # ── Step 3: Obtain model predictions on neighbourhood ─────────────────
+        # ── Step 3: Obtain model predictions on neighbourhood 
         model_preds = predict_fn(Z)[:, 1]   # P(attack)
 
-        # ── Step 4: Compute proximity weights via RBF kernel ──────────────────
+        # ── Step 4: Compute proximity weights via RBF kernel 
         # Normalised Euclidean distance from original instance
         diffs     = (Z - instance) / (stds + 1e-8)
         distances = np.sqrt((diffs ** 2).sum(axis=1))
         weights   = self._rbf_kernel(distances)
 
-        # ── Step 5: Fit weighted sparse Ridge surrogate ───────────────────────
+        # ── Step 5: Fit weighted sparse Ridge surrogate 
         surrogate = Ridge(alpha=1.0, fit_intercept=True)
         surrogate.fit(Z, model_preds, sample_weight=weights)
 
@@ -119,7 +101,7 @@ class LIMEExplainer:
         base_pred     = float(surrogate.intercept_)
         pred_original = float(predict_fn(instance.reshape(1, -1))[0, 1])
 
-        # ── Step 6: Select top-k features by absolute coefficient ─────────────
+        # ── Step 6: Select top-k features by absolute coefficient 
         sorted_idx  = np.argsort(np.abs(coefficients))[::-1][:self.n_features]
         top_features= [
             {
@@ -140,7 +122,7 @@ class LIMEExplainer:
         }
 
 
-# ── Plotting functions ────────────────────────────────────────────────────────
+# ── Plotting functions 
 def plot_lime_instance(explanation: dict, instance_idx: int,
                        y_true: int, model_name: str):
     """Horizontal bar chart of LIME feature weights for one instance."""

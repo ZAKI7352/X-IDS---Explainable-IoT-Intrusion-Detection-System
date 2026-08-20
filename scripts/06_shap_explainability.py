@@ -40,18 +40,10 @@ os.makedirs(EXPL_DIR, exist_ok=True)
 np.random.seed(RANDOM_SEED)
 
 
-# ── Tree SHAP implementation ──────────────────────────────────────────────────
+# ── Tree SHAP implementation 
 def compute_tree_shap_local(model, X_instance: np.ndarray,
                              X_background: np.ndarray,
                              feature_names: list) -> np.ndarray:
-    """
-    Compute approximate Shapley values for a single instance using
-    the marginal contribution approach with random feature orderings.
-    Works for any sklearn estimator with predict_proba.
-
-    This is the model-agnostic Shapley estimation algorithm.
-    Reference: Strumbelj & Kononenko (2014)
-    """
     rng = np.random.default_rng(RANDOM_SEED)
     n_features = len(feature_names)
     n_perms    = 16      # number of permutation samples
@@ -116,7 +108,7 @@ def compute_built_in_importance(model, feature_names: list) -> pd.Series:
     return None
 
 
-# ── Plotting functions ────────────────────────────────────────────────────────
+# ── Plotting functions 
 def plot_global_shap_summary(importance: pd.Series, model_name: str,
                              model_label: str, color: str):
     """Horizontal bar chart — global SHAP feature importance."""
@@ -276,7 +268,7 @@ def run_shap():
         print(f"\n  ── {model_label} ──────────────────────────")
         model = joblib.load(model_path)
 
-        # ── Global SHAP ──────────────────────────────────────────
+        # ── Global SHAP 
         print(f"  Computing global SHAP (permutation importance)...")
         # Use a subset for speed
         rng     = np.random.default_rng(RANDOM_SEED)
@@ -304,7 +296,7 @@ def run_shap():
 
         plot_global_shap_summary(global_imp, model_name, model_label, color)
 
-        # ── Local SHAP — specific instances ──────────────────────
+        # ── Local SHAP — specific instances 
         print(f"\n  Computing local SHAP values for representative instances...")
 
         # Select 3 representative instances: high confidence attack,

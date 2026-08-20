@@ -37,16 +37,11 @@ plt.style.use(PLOT_STYLE)
 np.random.seed(RANDOM_SEED)
 
 
-# ── Metric 1: Fidelity ────────────────────────────────────────────────────────
+# ── Metric 1: Fidelity 
 def compute_fidelity(model, instance: np.ndarray,
                      X_background: np.ndarray,
                      n_samples: int = 200,
                      kernel_width: float = 0.75) -> dict:
-    """
-    Fidelity measures how well the linear surrogate model approximates
-    the black-box model on the local neighbourhood of the instance.
-    Higher R² = higher fidelity = more trustworthy explanation.
-    """
     rng  = np.random.default_rng(RANDOM_SEED)
     stds = X_background.std(axis=0) + 1e-8
 
